@@ -1,0 +1,24 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "nitrosecurestorage"
+  ],
+  "ios": {
+    "iosModuleName": "NitroSecureStorage"
+  },
+  "android": {
+    "androidNamespace": [
+      "nitrosecurestorage"
+    ],
+    "androidCxxLibName": "NitroSecureStorage"
+  },
+  "autolinking": {
+    "NitroSecureStorage": {
+      "swift": "HybridNitroSecureStorage",
+      "kotlin": "HybridNitroSecureStorage"
+    }
+  },
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
